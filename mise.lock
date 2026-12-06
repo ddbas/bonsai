@@ -124,14 +124,7 @@ url = "https://nodejs.org/dist/v26.11.1/node-v26.11.1-win-x64.zip"
 
 [[tools."npm:@colbymchenry/codegraph"]]
 version = "1.6.0"
-aube = { path = ".mise/locks/npm-colbymchenry-codegraph/1.6.0", digest = "sha256:60aed54bfd7f0a340e1aa547a9b1921d6a9e3dc06a134f0de4e9f8cc83364bfe" }
 backend = "npm:@colbymchenry/codegraph"
-specifiers = ["latest"]
-
-[[tools."npm:@fission-ai/openspec"]]
-version = "1.13.0"
-aube = { path = ".mise/locks/npm-fission-ai-openspec/1.13.0", digest = "sha256:3f10b43ab9a6b818dc01d1f9dceb14a971a17192bded44c4a21cf3fe0d2b9276" }
-backend = "npm:@fission-ai/openspec"
 specifiers = ["latest"]
 
 [[tools.pnpm]]
